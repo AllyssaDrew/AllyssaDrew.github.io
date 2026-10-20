@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeyu Gan | Statistical Genetics</title>
+<meta name="description" content="Zeyu Gan, M.S. student in Biostatistics at UNC Chapel Hill, working on statistical methods for genetic studies of diverse and multi-ancestry populations. Applying to PhD programs for Fall 2027.">
+<meta property="og:title" content="Zeyu Gan | Statistical Genetics">
+<meta property="og:description" content="M.S. Biostatistics, UNC Chapel Hill. Applying to PhD programs in Biostatistics, Statistics and Biomedical Data Science for Fall 2027.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://allyssadrew.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5d4a'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='white' text-anchor='middle'%3EZG%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --card: #ffffff;
+    --ink: #1c2420;
+    --ink-2: #4d5852;
+    --ink-3: #7c8680;
+    --line: #e4e1d8;
+    --accent: #2f5d4a;
+    --accent-ink: #ffffff;
+    --accent-soft: #e5eee8;
+    --award: #8a6418;
+    --award-soft: #f6ecd6;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141917;
+      --card: #1c2320;
+      --ink: #eceae4;
+      --ink-2: #b3bcb6;
+      --ink-3: #87918b;
+      --line: #2e3833;
+      --accent: #84bfa2;
+      --accent-ink: #10201a;
+      --accent-soft: #22322b;
+      --award: #e2b35c;
+      --award-soft: #3a3020;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 40px 20px 56px;
+  }
+  header { margin-bottom: 28px; }
+  .monogram {
+    width: 56px; height: 56px;
+    border-radius: 16px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    display: grid; place-items: center;
+    font-family: var(--serif);
+    font-size: 24px;
+    letter-spacing: 0.5px;
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 1.15;
+    margin: 0 0 6px;
+  }
+  .role { color: var(--ink-2); margin: 0; }
+  .seeking {
+    background: var(--accent);
+    color: var(--accent-ink);
+    border-radius: 18px;
+    padding: 22px 22px 20px;
+    margin: 0 0 14px;
+  }
+  .seeking-label {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1.5px solid currentColor;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .seeking-main {
+    font-family: var(--serif);
+    font-size: 23px;
+    line-height: 1.3;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .seeking-sub { font-size: 16px; line-height: 1.5; opacity: 0.92; }
+  .seeking-sub a { color: inherit; font-weight: 700; }
+  .about a { color: var(--accent); font-weight: 600; text-decoration: none; border-bottom: 1px solid currentColor; }
+  .cta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 26px 0 34px;
+  }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 48px;
+    padding: 0 18px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+    grid-column: 1 / -1;
+    font-size: 17px;
+  }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+  h2 {
+    font-size: 13px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin: 0 0 12px;
+    font-weight: 700;
+  }
+  section { margin-bottom: 34px; }
+  p { margin: 0 0 12px; }
+  .poster {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px 20px;
+  }
+  .poster .board {
+    display: inline-block;
+    font-size: 15px;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 8px;
+    padding: 3px 10px;
+    margin-bottom: 10px;
+  }
+  .poster .board strong { font-size: 17px; letter-spacing: 0.5px; }
+  .details {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 6px 14px;
+    margin: 16px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+  }
+  .details dt { color: var(--ink-3); font-weight: 600; }
+  .details dd { margin: 0; color: var(--ink); }
+  .poster .title { font-family: var(--serif); font-size: 19px; line-height: 1.35; margin-bottom: 12px; }
+  .award {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: var(--award-soft);
+    color: var(--award);
+    font-size: 14px;
+    font-weight: 600;
+  }
+  ul.work { list-style: none; margin: 0; padding: 0; }
+  ul.work li { padding: 14px 0; border-top: 1px solid var(--line); }
+  ul.work li:last-child { border-bottom: 1px solid var(--line); }
+  .work .name { font-weight: 700; }
+  .work .name a { color: var(--accent); text-decoration: none; }
+  .work .name a:hover { text-decoration: underline; }
+  .work .desc { color: var(--ink-2); font-size: 16px; }
+  .work .tag { color: var(--ink-3); font-size: 14px; }
+  footer { color: var(--ink-3); font-size: 14px; }
+  footer a { color: inherit; }
+  @media (min-width: 560px) {
+    main { padding-top: 64px; }
+    h1 { font-size: 44px; }
+    .cta { grid-template-columns: repeat(4, 1fr); }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="monogram" aria-hidden="true">ZG</div>
+    <h1>Zeyu Gan</h1>
+    <p class="role">M.S. student in Biostatistics, University of North Carolina at Chapel Hill</p>
+  </header>
+
+  <aside class="seeking" aria-label="PhD applications">
+    <div class="seeking-label">Fall 2027</div>
+    <div class="seeking-main">Applying to PhD programs in Biostatistics, Statistics and Biomedical Data Science</div>
+    <div class="seeking-sub">I would welcome recommendations for PhD opportunities. Please reach out at <a href="mailto:ganzeyu@unc.edu?subject=PhD%20opportunity">ganzeyu@unc.edu</a>.</div>
+  </aside>
+
+  <nav class="cta" aria-label="Links">
+    <a class="btn primary" href="cv.pdf" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>
+      View my CV (PDF)
+    </a>
+    <a class="btn" href="mailto:ganzeyu@unc.edu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      Email
+    </a>
+    <a class="btn" href="https://github.com/AllyssaDrew" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://orcid.org/0009-0000-5536-2402" target="_blank" rel="noopener">ORCID</a>
+    <a class="btn" href="https://www.linkedin.com/in/zeyu-gan-16223a328/" target="_blank" rel="noopener">LinkedIn</a>
+  </nav>
+
+  <section class="about" aria-labelledby="about">
+    <h2 id="about">About</h2>
+    <p>I am a second-year M.S. student in Biostatistics at UNC Chapel Hill, advised by <a href="https://www.xihaoli.org/" target="_blank" rel="noopener">Xihao Li</a> and <a href="https://www.med.upenn.edu/apps/faculty/index.php/g275/p9187091" target="_blank" rel="noopener">Quan Sun</a>.</p>
+    <p>I develop statistical methods for genetic studies of diverse and multi-ancestry populations, including admixture mapping, ancestry-aware fine-mapping and genome-wide interaction testing, and apply them to diverse genomic data. I am also interested in high-dimensional inference, causal inference and machine learning for health data.</p>
+  </section>
+
+  <section aria-labelledby="ashg">
+    <h2 id="ashg">At ASHG 2026</h2>
+    <div class="poster">
+      <div class="board">Poster Board <strong>8366W</strong></div>
+      <div class="title">Ancestry-Specific Regulatory Landscape of the Human Plasma Proteome in Admixed Populations</div>
+      <span class="award">Reviewers' Choice Abstract Award</span>
+      <dl class="details">
+        <dt>When</dt>
+        <dd><time datetime="2026-10-21T14:30-04:00">Wednesday, October 21<br>2:30&nbsp;–&nbsp;4:30&nbsp;PM&nbsp;EDT</time></dd>
+        <dt>Where</dt>
+        <dd>Exhibit &amp; Poster Hall, Palais des congrès de Montréal</dd>
+        <dt>Session</dt>
+        <dd>Statistical Genetics and Genetic Epidemiology Poster Session</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section aria-labelledby="work">
+    <h2 id="work">Selected work</h2>
+    <ul class="work">
+      <li>
+        <div class="name"><a href="https://github.com/AllyssaDrew/ADMIT" target="_blank" rel="noopener">ADMIT</a></div>
+        <div class="desc">Calibrated admixture mapping that accounts for local-ancestry calling error, applied to 2,920 plasma proteins in 52,639 UK Biobank participants.</div>
+        <div class="tag">R package · manuscript in preparation</div>
+      </li>
+      <li>
+        <div class="name">SCAMPI</div>
+        <div class="desc">A scalable framework for genome-wide interaction testing that leverages correlations across traits.</div>
+        <div class="tag">Co-first author · in revision at The American Journal of Human Genetics</div>
+      </li>
+      <li>
+        <div class="name"><a href="https://www.medrxiv.org/content/10.64898/2026.09.21.26363596v1" target="_blank" rel="noopener">Genetic architecture of immune-mediated TTP</a></div>
+        <div class="desc">A two-stage GWAS in 1,344 Han Chinese individuals, identifying a novel susceptibility locus and localizing the MHC signal to HLA-DRB1 amino acid position 74.</div>
+        <div class="tag">medRxiv preprint</div>
+      </li>
+      <li>
+        <div class="name"><a href="https://github.com/AllyssaDrew/Delphi-Px-EHR-Foundation-model-with-MIMIC-IV" target="_blank" rel="noopener">Delphi-Px</a></div>
+        <div class="desc">Extends a generative EHR foundation model with phenotype tokens extracted from MIMIC-IV discharge summaries for mortality prediction.</div>
+        <div class="tag">Course project · open-source code and technical report</div>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Happy to chat about statistical genetics, and grateful for any PhD program or lab recommendations. Reach me at <a href="mailto:ganzeyu@unc.edu?subject=PhD%20opportunity">ganzeyu@unc.edu</a>.</p>
+    <p>Last updated October 2026</p>
+  </footer>
+</main>
+</body>
+</html>
